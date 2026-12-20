@@ -1,12 +1,12 @@
 <div align="center">
 
-# Scan&Prints — Windows Desktop Print Agent (`v2.2.6`)
+# Scan&Prints — Windows Desktop Print Agent (`v2.2.7`)
 
 **Autonomous Counter QR Printing, Direct UPI Billing & Multi-Printer Routing for Indian Cyber Cafés, Xerox Shops, and CSC Centers**
 
 [![Website](https://img.shields.io/badge/Website-www.scanandprints.in-e11d48?style=for-the-badge)](https://www.scanandprints.in/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Install%20App-0078D4?style=for-the-badge)](https://apps.microsoft.com/detail/9PDPPFCP72TD)
-[![GitHub Release](https://img.shields.io/badge/Release-v2.2.6-111111?style=for-the-badge)](https://github.com/govindkumarjangid/ScanAndPrint_Agent/releases/tag/v2.2.6)
+[![GitHub Release](https://img.shields.io/badge/Release-v2.2.7-111111?style=for-the-badge)](https://github.com/govindkumarjangid/ScanAndPrint_Agent/releases/tag/v2.2.7)
 [![Free Trial](https://img.shields.io/badge/Free%20Demo-48%20Hours-059669?style=for-the-badge)](https://www.scanandprints.in/register)
 
 [Live Website](https://www.scanandprints.in/) • [2-Minute Setup Guide](https://www.scanandprints.in/how-to-setup) • [Plans & Pricing](https://www.scanandprints.in/pricing) • [Free Shop Tools](https://www.scanandprints.in/tools) • [YouTube Tutorials](https://www.youtube.com/@ScanAndPrints)
