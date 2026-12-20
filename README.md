@@ -1,9 +1,11 @@
+
+
+# Scan&Prints — QR Se Print & Auto-Print Software for Indian Cyber Cafés, Xerox Shops & CSC Centers (v2.2.7)
+
+**Official Windows Desktop & Android USB-OTG Auto-Print Agent for [Scan&Prints](https://www.scanandprints.in/)** — turn any existing USB or Wi-Fi shop printer into an automated QR self-service print kiosk with **0% UPI commission**, zero WhatsApp number sharing, and **20+ built-in CSC / e-Mitra document tools**.
+
 <div align="center">
-
-# Scan&Prints — Windows Desktop Print Agent (`v2.2.7`)
-
-**Autonomous Counter QR Printing, Direct UPI Billing & Multi-Printer Routing for Indian Cyber Cafés, Xerox Shops, and CSC Centers**
-
+  
 [![Website](https://img.shields.io/badge/Website-www.scanandprints.in-e11d48?style=for-the-badge)](https://www.scanandprints.in/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Install%20App-0078D4?style=for-the-badge)](https://apps.microsoft.com/detail/9PDPPFCP72TD)
 [![GitHub Release](https://img.shields.io/badge/Release-v2.2.7-111111?style=for-the-badge)](https://github.com/govindkumarjangid/ScanAndPrint_Agent/releases/tag/v2.2.7)
@@ -13,96 +15,93 @@
 
 </div>
 
----
+[Start 48-Hour Free Pro Demo](https://www.scanandprints.in/register) • [Download on Microsoft Store (v2.2.7)](https://apps.microsoft.com/detail/9pdppfcp72td) • [Plans & Pricing (From ₹149/mo)](https://www.scanandprints.in/pricing) • [2-Minute Setup Guide](https://www.scanandprints.in/how-to-setup) • [Shop Profit Calculator](https://www.scanandprints.in/profit-calculator) • [YouTube Tutorials](https://www.youtube.com/@ScanAndPrints)
 
-## Overview
+## Why Shops Switch from WhatsApp & Capped QR Print Tools
 
-**Scan&Prints Desktop Agent** (`ScanAndPrint_Agent`) is the official lightweight Windows background spooler for **[Scan&Prints — QR Se Print Software](https://www.scanandprints.in/)**.
+Local Xerox shops, cyber cafés, CSC centers, and state e-Mitra kiosks lose hours every day saving customer phone numbers, dealing with WhatsApp Web logouts, downloading PDFs manually, and verifying ₹5–₹20 UPI screenshots during peak rush.
 
-Instead of managing messy WhatsApp chats, virus-infected USB pen drives, or ₹1,00,000+ hardware kiosk machines, shop owners pair this agent with their existing Windows PC and standard USB/LAN/Wi-Fi printers. Customers simply scan the counter QR code from any smartphone camera, upload PDFs/photos, select B&W/Color/Duplex options, pay directly via UPI (**0% platform commission**), and the agent silently prints jobs in seconds.
+With **Scan&Prints**, your counter runs automatically on the printers you already own:
 
----
+1. **Customer scans your counter QR code** using any smartphone camera (no app download, no WhatsApp number shared) or sends files via your **Telegram Print Bot**.
+2. **Uploads PDFs or photos** and selects Black & White / Color, page range, copies, and duplex settings.
+3. **Pays directly to your UPI** with **0% platform commission**.
+4. **Silent auto-printing** routes the job immediately to your mapped B&W, Color, A3/A4, or photo printer, followed by automatic temporary file cleanup for customer privacy.
 
-## Download & Installation (`v2.2.6`)
+## Active Plans & Pricing (No Hidden Commissions)
 
-| Option | Source | Highlights |
-| :--- | :--- | :--- |
-| **Microsoft Store App (Recommended)** | [Install from Microsoft Store](https://apps.microsoft.com/detail/9PDPPFCP72TD) | Signed Microsoft Store MSIX package (`Scan-And-Prints-Store.msix`), zero SmartScreen warnings, automatic updates |
-| **Direct Windows Installer (`.exe`)** | [Download `Scan-And-Prints-Setup.exe` (`v2.2.6`)](https://github.com/govindkumarjangid/ScanAndPrint_Agent/releases/download/v2.2.6/Scan-And-Prints-Setup.exe) | Lightweight ~65 MB installer for Windows 7 (SP1), 8, 8.1, 10 & 11 (32-bit & 64-bit) |
-| **No-PC Android Alternative** | [Scan&Prints Android USB-OTG](https://www.scanandprints.in/android) | Print directly from an Android phone using a USB OTG cable, Wi-Fi, or Bluetooth |
+Every new shop gets a **48-Hour Full Pro Demo** (no credit card required, up to 500 jobs/day).
 
-> **Full Step-by-Step Setup Instructions:** [https://www.scanandprints.in/how-to-setup](https://www.scanandprints.in/how-to-setup)
+| Plan | Monthly Price | Yearly Price | Printers Supported | Daily Job Capacity | UPI Commission |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Basic** | ₹149 / month | ₹699 / year (₹58/mo) | 1 Printer | 20 jobs / day | 0% |
+| **Starter (Most Popular)** | ₹199 / month | ₹899 / year | 2 Printers | 50 jobs / day | 0% |
+| **Pro** | ₹299 / month | ₹999 / year | 3 Dedicated Printers | 150 jobs / day | 0% |
 
----
+View full plan breakdown and FAQs at [scanandprints.in/pricing](https://www.scanandprints.in/pricing).
 
-## Key Capabilities
+## Scan&Prints vs Indian Alternatives (QrToPrint, QR Se Print, ApnaPrinter, EasyPprint, QwikPrint & Scan2Print)
 
-- **Zero-App Customer Experience:** Customers scan your counter QR standee in Chrome/Safari/Google Lens — no Play Store/App Store download required.
-- **Automatic B&W vs Color Printer Routing:** Map monochrome laser printers (e.g., **HP LaserJet 1020**, **Canon LBP2900B**) for Black & White pages and ink-tank printers (e.g., **Epson EcoTank L3210**, **Brother**) for Color & Photo jobs.
-- **0% UPI Commission:** Customer UPI payments (PhonePe, Google Pay, Paytm, BHIM) settle 100% directly into the shopkeeper's bank/UPI account. Also supports **Pay Cash at Counter** with one-click owner approval.
-- **Duplex, N-in-1 & Page-Range Engine:** Supports double-sided printing, custom page ranges (`1, 3-5`, odd/even), mixed B&W + Color page counting, and front-side multi-document alignment.
-- **WhatsApp & Telegram Bot File Ingest:** Customers can forward files directly to your shop's kiosk session with automated privacy cleanup.
-- **Ephemeral Privacy Protection:** Customer documents (Aadhaar, PAN cards, mark sheets, salary slips) are auto-purged based on retention rules (48h on demo; plan-based schedules) to comply with customer privacy expectations.
-- **Low-Spec Friendly:** Runs cleanly over TLS WebSocket even on older counter PCs (Core 2 Duo / i3 with 1 GB–2 GB RAM).
+Looking for a **QrToPrint alternative**, **QR Se Print alternative**, **ApnaPrinter alternative**, **EasyPprint alternative**, or **Scan2Print alternative** for an Indian Xerox shop or cyber café? Here is how Scan&Prints compares on verified public specs:
 
----
+| Platform | Pricing Model | Order / Capacity Limits | Hardware & Device Support | Key Difference vs Scan&Prints |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Scan&Prints](https://www.scanandprints.in/)** | ₹149–₹299/mo or ₹699–₹999/yr | 20–150 jobs/day (up to 54,750/yr on Pro) | Existing USB/Wi-Fi printers (Windows PC + Android USB-OTG) | 0% UPI commission, Telegram bot, multi-printer routing, 20+ built-in CSC/e-Mitra tools |
+| **QrToPrint** ([Compare](https://www.google.com/search?q=https%3A%2F%2Fwww.scanandprints.in%2Fcompare%2Fscanandprints-vs-qrtoprint)) | ₹99 / ₹499 / ₹999 per year | Hard annual caps: 500 / 4,000 / 10,000 orders/yr | Windows PC only | Busy shops doing 50 orders/day exhaust the ₹99 plan in 10 days; no Android OTG or CSC tools |
+| **QR Se Print** ([Compare](https://www.scanandprints.in/compare/scanandprints-vs-qr-se-print)) | ₹99–₹349/mo or ₹699–₹999/yr | Plan-based | Windows PC + Android | 24-hr trial vs Scan&Prints' 48-hr Pro demo + 20+ integrated browser studio utilities |
+| **ApnaPrinter** ([Compare](https://www.scanandprints.in/compare/apnaprinter-alternative)) | ₹600/yr (discounted) | Unlimited | Windows PC only | Requires manual owner "Approve & Print" per job; no zero-touch UPI auto-print or Android OTG |
+| **EasyPprint** | Hardware kiosks ₹1.5L–₹2.5L + shop software | Kiosk / custom | Proprietary kiosk or shop setup | High upfront hardware cost vs using your existing shop USB/Wi-Fi printers |
+| **QwikPrint / Scan2Print** ([Compare](https://www.scanandprints.in/compare/scan2print-alternative)) | Unattended campus kiosk franchise | Kiosk-based | Dedicated vending machines | Built for unattended hostel/campus kiosks, not existing local Xerox shop counters |
 
-## Live Platform Links (`www.scanandprints.in`)
-
-### Core Pages & Solutions
-- **Home (QR Se Print Software):** [https://www.scanandprints.in/](https://www.scanandprints.in/)
-- **Start 48-Hour Free Demo (No Card):** [https://www.scanandprints.in/register](https://www.scanandprints.in/register)
-- **Plans & Pricing (Starts ₹99/month):** [https://www.scanandprints.in/pricing](https://www.scanandprints.in/pricing)
-- **Features & Security Architecture:** [https://www.scanandprints.in/features](https://www.scanandprints.in/features)
-- **Shop Profit & ROI Calculator:** [https://www.scanandprints.in/profit-calculator](https://www.scanandprints.in/profit-calculator)
-- **Cyber Café Printing Software:** [https://www.scanandprints.in/cyber-cafe-printing-software](https://www.scanandprints.in/cyber-cafe-printing-software)
-- **Xerox & Photocopy Shop Software:** [https://www.scanandprints.in/xerox-shop-software](https://www.scanandprints.in/xerox-shop-software)
-- **CSC & Jan Seva Kendra Auto-Print:** [https://www.scanandprints.in/csc-center-printing-software](https://www.scanandprints.in/csc-center-printing-software)
-- **QR Code Printing System:** [https://www.scanandprints.in/qr-code-printing](https://www.scanandprints.in/qr-code-printing)
-- **Auto Print Software:** [https://www.scanandprints.in/auto-print-software](https://www.scanandprints.in/auto-print-software)
-- **Passport Photo Maker Studio:** [https://www.scanandprints.in/passport-photo-maker](https://www.scanandprints.in/passport-photo-maker)
-
-### State e-Gov Solutions
-- [Rajasthan e-Mitra](https://www.scanandprints.in/solutions/emitra-rajasthan) • [UP Jan Seva Kendra](https://www.scanandprints.in/solutions/up-jan-seva-kendra) • [Bihar RTPS & Vasudha](https://www.scanandprints.in/solutions/bihar-rtps-csc) • [MP Online Kiosk](https://www.scanandprints.in/solutions/mp-online) • [Maharashtra Maha e-Seva](https://www.scanandprints.in/solutions/maha-eseva)
-
-### Free Online Browser Tools (for Counters & Students)
-- **Free Tools Hub:** [https://www.scanandprints.in/tools](https://www.scanandprints.in/tools)
-- **Print Shop Rate Board Maker (EN/HI/MR):** [https://www.scanandprints.in/tools/rate-list-maker](https://www.scanandprints.in/tools/rate-list-maker)
-- **2-in-1 Aadhaar / PAN / Voter ID Maker:** [https://www.scanandprints.in/tools/aadhaar-2-in-1-id-card-maker](https://www.scanandprints.in/tools/aadhaar-2-in-1-id-card-maker)
-- **20KB Photo & Signature Resizer (SSC/UPSC):** [https://www.scanandprints.in/tools/20kb-photo-signature-resizer](https://www.scanandprints.in/tools/20kb-photo-signature-resizer)
-- **PDF Compressor (Under 500KB / 200KB):** [https://www.scanandprints.in/tools/pdf-compressor-500kb](https://www.scanandprints.in/tools/pdf-compressor-500kb)
-
-### Honest Software Comparisons
-- **Comparisons Hub:** [https://www.scanandprints.in/compare](https://www.scanandprints.in/compare)
-- **Scan&Prints vs QR Se Print (2026):** [https://www.scanandprints.in/compare/scanandprints-vs-qr-se-print](https://www.scanandprints.in/compare/scanandprints-vs-qr-se-print)
-- **Scan2Print Alternative:** [https://www.scanandprints.in/compare/scan2print-alternative](https://www.scanandprints.in/compare/scan2print-alternative)
-- **ApnaPrinter Alternative:** [https://www.scanandprints.in/compare/apnaprinter-alternative](https://www.scanandprints.in/compare/apnaprinter-alternative)
-- **Scan2Paper Alternative:** [https://www.scanandprints.in/compare/scan2paper-alternative](https://www.scanandprints.in/compare/scan2paper-alternative)
-
-### Helpful Guides & Documentation
-- [QR Se Print Kaise Kare (Complete Guide)](https://www.scanandprints.in/blog/qr-se-print-kaise-kare-guide)
-- [Telegram Se Print Kaise Kare Guide](https://www.scanandprints.in/blog/telegram-se-print-kaise-kare-guide)
-- [HP 1020 & Canon LBP2900B Auto Print Setup Checklist](https://www.scanandprints.in/blog/hp-1020-canon-lbp2900b-auto-print-setup-checklist)
-- [Partner & Affiliate Program (15% Recurring)](https://www.scanandprints.in/partner)
-
----
+Browse all detailed side-by-side comparisons at [scanandprints.in/compare](https://www.scanandprints.in/compare).
 
 ## Quick 4-Step Counter Setup
 
-1. Create a free 48-hour trial account at **[www.scanandprints.in/register](https://www.scanandprints.in/register)**.
-2. Install **Scan&Prints** via [Microsoft Store](https://apps.microsoft.com/detail/9PDPPFCP72TD) or [GitHub Releases (`v2.2.6`)](https://github.com/govindkumarjangid/ScanAndPrint_Agent/releases/tag/v2.2.6).
-3. Copy your **Shop ID** and **Shop Secret Key** from **Dashboard → Print Agent**, paste into the app's **Shop Setup** tab, and click **Save & Connect**.
-4. Map your B&W / Color printers, download your A4 QR counter standee, and start accepting automated QR print jobs.
+1. Create a free 48-hour demo account at [scanandprints.in/register](https://www.scanandprints.in/register).
+2. Install **Scan&Prints Desktop Agent (v2.2.7)** from the [Microsoft Store](https://apps.microsoft.com/detail/9pdppfcp72td) (Windows 10/11) or via GitHub Releases, or connect an Android phone via USB-OTG.
+3. Copy your **Shop ID** and **Desktop Agent Key** from `Dashboard → Print Agent` and click **Save & Connect**.
+4. Map your B&W and Color printers, print your A4 QR counter standee, and start accepting automated QR print jobs.
 
----
+Full setup guide: [scanandprints.in/how-to-setup](https://www.scanandprints.in/how-to-setup)
 
-## Official Support & Verified Channels
+## All Live Scan&Prints Pages & Free Shop Tools
 
-- **Support Portal:** [https://www.scanandprints.in/contact](https://www.scanandprints.in/contact)
-- **Email:** [support@scanandprints.in](mailto:support@scanandprints.in)
+### Core Solutions
+- [QR Se Print Software Home](https://www.scanandprints.in/)
+- [Cyber Café Printing Software (India)](https://www.scanandprints.in/cyber-cafe-printing-software)
+- [Xerox & Photocopy Shop Software](https://www.scanandprints.in/xerox-shop-software)
+- [CSC & Jan Seva Kendra Auto-Print Software](https://www.scanandprints.in/csc-center-printing-software)
+- [QR Code Printing System](https://www.scanandprints.in/qr-code-printing)
+- [Auto Print Software](https://www.scanandprints.in/auto-print-software)
+- [Features & Security Architecture](https://www.scanandprints.in/features)
+- [Shop Profit & ROI Calculator](https://www.scanandprints.in/profit-calculator)
+- [WhatsApp Print Alternative Guide](https://www.scanandprints.in/blog/whatsapp-print-alternative-qr-kiosk)
+
+### Free Online Browser Tools (For Cyber Cafés, CSCs & Students)
+- [Passport Photo Maker Studio](https://www.scanandprints.in/passport-photo-maker)
+- [2-in-1 Aadhaar / PAN / Voter ID Card Maker](https://www.scanandprints.in/tools/aadhaar-2-in-1-id-card-maker)
+- [20KB Photo & Signature Resizer (SSC / UPSC / Govt Forms)](https://www.scanandprints.in/tools/20kb-photo-signature-resizer)
+- [PDF Compressor (Under 500KB / 200KB)](https://www.scanandprints.in/tools/pdf-compressor-500kb)
+
+### Software Comparisons
+- [All Comparisons Hub](https://www.scanandprints.in/compare)
+- [Scan\&Prints vs QrToPrint](https://www.google.com/search?q=https%3A%2F%2Fwww.scanandprints.in%2Fcompare%2Fscanandprints-vs-qrtoprint)
+- [Scan&Prints vs QR Se Print](https://www.scanandprints.in/compare/scanandprints-vs-qr-se-print)
+- [ApnaPrinter Alternative](https://www.scanandprints.in/compare/apnaprinter-alternative)
+- [Scan2Print Alternative](https://www.scanandprints.in/compare/scan2print-alternative)
+- [Scan2Paper Alternative](https://www.scanandprints.in/compare/scan2paper-alternative)
+
+## Official Profiles & Verified Support Channels
+
+- **Website:** [https://www.scanandprints.in/](https://www.scanandprints.in/)
+- **About & Contact:** [About Scan&Prints](https://www.scanandprints.in/about) • [Support Portal](https://www.scanandprints.in/contact)
+- **Microsoft Store App:** [Scan&Prints - QR se Print (v2.2.7)](https://apps.microsoft.com/detail/9pdppfcp72td)
+- **GitHub Repository:** [govindkumarjangid/ScanAndPrint_Agent](https://github.com/govindkumarjangid/ScanAndPrint_Agent)
+- **YouTube Channel:** [youtube.com/@ScanAndPrints](https://www.youtube.com/@ScanAndPrints)
+- **IndiaMART Listing:** [indiamart.com/scan-and-prints](https://www.google.com/search?q=https%3A%2F%2Fwww.indiamart.com%2Fscan-and-prints)
+- **Trustpilot:** [trustpilot.com/review/scanandprints.in](https://www.trustpilot.com/review/scanandprints.in)
+- **SaaSHub:** [saashub.com/u/ScanAndPrints](https://www.saashub.com/u/ScanAndPrints)
+- **LinkedIn:** [linkedin.com/company/scan-and-prints-qr-se-print-software](https://www.linkedin.com/company/scan-and-prints-qr-se-print-software)
+- **Email:** `support@scanandprints.in`
 - **Helpline / WhatsApp:** `+91 7073904473`
 - **Head Office:** Tonk Road, Near Gandhi Nagar Railway Station, Jaipur, Rajasthan 302015, India
-- **YouTube Channel:** [youtube.com/@ScanAndPrints](https://www.youtube.com/@ScanAndPrints)
-- **Google Business Profile:** [View on Google Maps](https://www.google.com/maps/place/Scan%26Prints/data=!4m7!3m6!1s0x396db59eacefb81f:0x97a1dae1060423d9!8m2!3d26.8722319!4d75.7957316!16s%2Fg%2F11z_1xtztp!19sChIJH7jvrJ61bTkR2SMEBuHaoZc?hl=en)
-- **IndiaMART Listing:** [indiamart.com/scan-and-prints](https://www.indiamart.com/scan-and-prints/)
-- **Privacy & Security:** [Privacy Policy](https://www.scanandprints.in/privacy-policy) • [security.txt](https://www.scanandprints.in/.well-known/security.txt)
